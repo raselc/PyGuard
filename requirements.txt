@@ -1,0 +1,5 @@
+ruff
+rich
+requests
+osv-scan
+semgrep
