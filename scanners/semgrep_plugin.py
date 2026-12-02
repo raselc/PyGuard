@@ -28,7 +28,8 @@ class SemgrepPlugin(BaseScanner):
             result = subprocess.run(
                 command,
                 capture_output=True,
-                text=True
+                text=True,
+                encoding='utf-8'
             )
 
             # Semgrep returns non-zero exit codes when it finds issues, 

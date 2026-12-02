@@ -29,7 +29,8 @@ class RuffPlugin(BaseScanner):
             result = subprocess.run(
                 [sys.executable, "-m", "ruff", "check", str(target), "--output-format", "json", "--select", "S,E,F"],
                 capture_output=True,
-                text=True
+                text=True,
+                encoding='utf-8'
             )
 
             if result.stdout.strip():

@@ -24,8 +24,8 @@ def main():
     scanners = [
         RuffPlugin(),
         OSVSCAPlugin(),
-        DDFPlugin(),
-        SemgrepPlugin()
+        SemgrepPlugin(),
+        DDFPlugin()
     ]
 
     # Initialize LLM Client (pointing to local LM Studio)
