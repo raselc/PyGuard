@@ -18,7 +18,6 @@ def print_findings_table(findings: List[UnifiedFinding]):
     table.add_column("File", style="cyan")
     table.add_column("Line", style="magenta")
     table.add_column("Type", style="green")
-    #table.add_column("Base Score", style="yellow")
     table.add_column("Verified Score", style="red")
     table.add_column("Reasoning", style="white")
     table.add_column("Scanner Mitigation", style="blue")
@@ -42,9 +41,8 @@ def print_findings_table(findings: List[UnifiedFinding]):
             display_path,
             str(f.line_number),
             f.vulnerability_type,
-            str(f.base_cvss),
             str(verified_score),
-            reasoning[:50] + "..." if len(reasoning) > 50 else reasoning,
+            reasoning,
             f.scanner_mitigation,
             llm_mitigation
         )
