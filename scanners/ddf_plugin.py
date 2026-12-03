@@ -24,7 +24,7 @@ class DDFPlugin(BaseScanner):
             return []
 
         try:
-            # We assume the user has 'ddf' installed and available in PATH
+            # We will implement this later
             # Command: ddf scan <file> --format json
             result = subprocess.run(
                 ["ddf", "scan", str(target), "--format", "json"],

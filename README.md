@@ -1,4 +1,4 @@
-# 🛡️ PyGuard: LLM-Verified SAST & SCA Orchestrator
+# PyGuard: LLM-Verified SAST & SCA Orchestrator
 
 PyGuard is a modular security analysis tool designed to perform Static Application Security Testing (SAST) and Software Composition Analysis (SCA) on Python projects. It uniquely combines traditional pattern-matching engines with Large Language Models (LLMs) to verify vulnerabilities, drastically reducing false positives through context-aware reasoning.
 
@@ -91,7 +91,7 @@ To ensure modularity, every vulnerability is converted into this standardized JS
 ### Prerequisites
 - Python 3.10+
 - An LLM running locally via **LM Studio** (ensure the Local Server is started and OpenAI-compatible mode is enabled).
-- `ruff`, `deeper-data-flow`, and `semgrep` installed in your environment.
+- `ruff`, `deeper-data-flow(not completed)`, and `semgrep` installed in your environment.
 
 ### Installation
 1. Clone this repository.
@@ -111,7 +111,6 @@ python main.py <path_to_your_python_project>
 
 ##  Implementation Roadmap
 
-*Note: You can request coding for any specific sub-point (e.g., "Code 2.1").*
 
 ### Phase 1: The Foundation (MVP)
 - [x] **1.1** Implement `core/model.py` (Unified Finding schema)
@@ -139,7 +138,8 @@ python main.py <path_to_your_python_project>
 - [ ] **4.2** Implement `data/json_manager.py` (Persistent JSON/SQL storage)
 - [ ] **4.3** Implement FastAPI wrapper (Web Interface layer)
 - [ ] **4.4** Implement SQLite support (Data persistence layer)
-- [ ] **4.5** Add DAST plugin interface
+- [ ] **4.5** Implement chatbot for vulnerability discussion
+- [ ] **4.6** Add DAST plugin interface
 
 ---
 
