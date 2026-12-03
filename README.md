@@ -4,7 +4,7 @@ PyGuard is a modular security analysis tool designed to perform Static Applicati
 
 ##  Architecture
 
-### System Diagram (Mermaid)
+### System Diagram
 
 ```mermaid
 graph TD
